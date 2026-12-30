@@ -9,3 +9,34 @@ body {
     background-color: #fff9f5;
     color: #49352f;
 }
+
+/* NAVBAR */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 8%;
+    background-color: #fff9f5;
+}
+
+.logo {
+    font-size: 28px;
+    color: #a66b72;
+    letter-spacing: 1px;
+}
+
+.nav-links {
+    display: flex;
+    gap: 30px;
+    list-style: none;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #49352f;
+    font-size: 15px;
+}
+
+.nav-links a:hover {
+    color: #c47e89;
+}
